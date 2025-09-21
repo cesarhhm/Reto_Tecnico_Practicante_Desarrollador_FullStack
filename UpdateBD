@@ -1,0 +1,21 @@
+insert into marca (id_marca, nombre_marca) values 
+(1, 'Volvo'),
+(2, 'Scania'),
+(3, 'Fiat'),
+(4, 'Mercedes'),
+(5, 'Toyota')
+
+select * from marca;
+
+insert into bus (id_bus, caracteristica_bus, estado_bus, fecha_creacion_bus, numero_bus, placa_bus, id_marca) values 
+(1,'Capacidad maxima 30 personas',1,now(),101,'ABC-111', 1),
+(2,'Capacidad maxima 40 personas',1,now(),102,'ABC-222', 2),
+(3,'Capacidad maxima 50 personas',1,now(),103,'ABC-333', 3),
+(4,'Capacidad maxima 30 personas',0,now(),104,'ABC-444', 4),
+(5,'Capacidad maxima 40 personas',1,now(),105,'ABC-555', 5),
+(6,'Capacidad maxima 50 personas',1,now(),106,'ABC-666', 1),
+(7,'Capacidad maxima 30 personas',0,now(),107,'ABC-777', 3),
+(8,'Capacidad maxima 40 personas',1,now(),108,'ABC-888', 5),
+(9,'Capacidad maxima 50 personas',1,now(),109,'ABC-999', 3)
+
+select * from bus;
